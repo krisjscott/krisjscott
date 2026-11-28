@@ -7,9 +7,9 @@ Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.ti
 <!-- CURRENT-PROJECT:START -->
 **Currently working on:** [cirramount](https://github.com/krisjscott/cirramount)
 
-Latest public push: 27 Nov 2026, 19:33 UTC | [f3514cc](https://github.com/krisjscott/cirramount/commit/f3514ccd75d387f683ce1da82a984f06568cb99a)
+Latest public push: 28 Nov 2026, 18:34 UTC | [07fc633](https://github.com/krisjscott/cirramount/commit/07fc63315f7eb1fd41685963619c87aa1ab84df0)
 
-Release CirraMount 0&#46;2&#46;0 for Linux
+Clarify non&#45;AWS S3 setup and credential requirements
 <!-- CURRENT-PROJECT:END -->
 
 ---
