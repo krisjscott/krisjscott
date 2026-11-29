@@ -7,9 +7,9 @@ Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.ti
 <!-- CURRENT-PROJECT:START -->
 **Currently working on:** [cirramount](https://github.com/krisjscott/cirramount)
 
-Latest public push: 28 Nov 2026, 18:34 UTC | [07fc633](https://github.com/krisjscott/cirramount/commit/07fc63315f7eb1fd41685963619c87aa1ab84df0)
+Latest public push: 29 Nov 2026, 12:12 UTC | [b8d0feb](https://github.com/krisjscott/cirramount/commit/b8d0feb6eacc96d11956ab31b821ba629082a054)
 
-Clarify non&#45;AWS S3 setup and credential requirements
+Added some docs
 <!-- CURRENT-PROJECT:END -->
 
 ---
