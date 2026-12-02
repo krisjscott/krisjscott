@@ -5,11 +5,11 @@
 Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.tiesverse**. I debug from logs and source, and I build things beyond tutorials.
 
 <!-- CURRENT-PROJECT:START -->
-**Currently working on:** [cirramount](https://github.com/krisjscott/cirramount)
+**Currently working on:** [admin&#46;tiesverse&#46;com](https://github.com/krisjscott/admin.tiesverse.com)
 
-Latest public push: 29 Nov 2026, 12:12 UTC | [b8d0feb](https://github.com/krisjscott/cirramount/commit/b8d0feb6eacc96d11956ab31b821ba629082a054)
+Latest public push: 01 Dec 2026, 10:19 UTC | [918a663](https://github.com/krisjscott/admin.tiesverse.com/commit/918a6630dca76eec73d68a923bb64c79a5c25493)
 
-Added some docs
+Merge pull request &#35;1 from Ashutos865&#47;main
 <!-- CURRENT-PROJECT:END -->
 
 ---
