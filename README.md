@@ -5,11 +5,11 @@
 Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.tiesverse**. I debug from logs and source, and I build things beyond tutorials.
 
 <!-- CURRENT-PROJECT:START -->
-**Currently working on:** [cirramount](https://github.com/krisjscott/cirramount)
+**Currently working on:** [rocksdb&#45;ffm](https://github.com/krisjscott/rocksdb-ffm)
 
-Latest public push: 06 Dec 2026, 07:11 UTC | [5e3de22](https://github.com/krisjscott/cirramount/commit/5e3de221d8f464238e9ce2e54c08a758ada6eed0)
+Latest public push: 06 Dec 2026, 17:44 UTC | [3c77692](https://github.com/krisjscott/rocksdb-ffm/commit/3c776924bc4e9ef045b33171ba2e6b5d1e58319d)
 
-Release CirraMount 0&#46;3&#46;0
+Wrap reject&#95;too&#95;old&#95;file on IngestExternalFileOptions and ImportColumnFamilyOptions &#40;&#35;371&#41;
 <!-- CURRENT-PROJECT:END -->
 
 ---
