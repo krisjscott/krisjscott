@@ -5,11 +5,11 @@
 Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.tiesverse**. I debug from logs and source, and I build things beyond tutorials.
 
 <!-- CURRENT-PROJECT:START -->
-**Currently working on:** [rocksdb&#45;ffm](https://github.com/krisjscott/rocksdb-ffm)
+**Currently working on:** [event&#45;ticket&#45;booking&#45;system](https://github.com/krisjscott/event-ticket-booking-system)
 
-Latest public push: 06 Dec 2026, 17:44 UTC | [3c77692](https://github.com/krisjscott/rocksdb-ffm/commit/3c776924bc4e9ef045b33171ba2e6b5d1e58319d)
+Latest public push: 11 Dec 2026, 20:25 UTC | [35e29b8](https://github.com/krisjscott/event-ticket-booking-system/commit/35e29b84e04ec1c3cb85293c2575edbc4ac764c5)
 
-Wrap reject&#95;too&#95;old&#95;file on IngestExternalFileOptions and ImportColumnFamilyOptions &#40;&#35;371&#41;
+chore&#58; add prompts&#47; folder for the AI chat history
 <!-- CURRENT-PROJECT:END -->
 
 ---
