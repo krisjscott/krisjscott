@@ -5,11 +5,11 @@
 Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.tiesverse**. I debug from logs and source, and I build things beyond tutorials.
 
 <!-- CURRENT-PROJECT:START -->
-**Currently working on:** [event&#45;ticket&#45;booking&#45;system](https://github.com/krisjscott/event-ticket-booking-system)
+**Currently working on:** [rocksdb&#45;ffm](https://github.com/krisjscott/rocksdb-ffm)
 
-Latest public push: 13 Dec 2026, 20:28 UTC | [57f7dfa](https://github.com/krisjscott/event-ticket-booking-system/commit/57f7dfacbb849b4f0d30843a248e4ac3795c7ff4)
+Latest public push: 14 Dec 2026, 08:52 UTC | [975c63d](https://github.com/krisjscott/rocksdb-ffm/commit/975c63d0768bd27752766e9a59f5efda20190ab3)
 
-feat&#58; add StagePass ticket favicon assets
+Validate WaitForCompactOptions&#46;setTimeout and avoid Duration nanosecond overflow
 <!-- CURRENT-PROJECT:END -->
 
 ---
