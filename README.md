@@ -7,9 +7,9 @@ Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.ti
 <!-- CURRENT-PROJECT:START -->
 **Currently working on:** [fineract](https://github.com/krisjscott/fineract)
 
-Latest public push: 20 Dec 2026, 07:47 UTC | [386d5db](https://github.com/krisjscott/fineract/commit/386d5db932c5543b18d6e92f1663d2947a35de28)
+Latest public push: 23 Dec 2026, 08:33 UTC | [a2771d8](https://github.com/krisjscott/fineract/commit/a2771d80f53de6eb21f7a78f62c8560b262ff3f7)
 
-Merge pull request &#35;7397 from openMF&#47;FINERACT&#45;3229&#47;pl&#45;ca&#45;charge&#45;off&#45;and&#45;undo&#45;charge&#45;off
+Merge pull request &#35;7206 from Joab&#45;SC&#47;FINERACT&#45;3171&#45;client&#45;non&#45;person&#45;update
 <!-- CURRENT-PROJECT:END -->
 
 ---
