@@ -1,9 +1,11 @@
 import json
+import os
 import re
 import sys
 import unicodedata
 from datetime import datetime
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 USER = "krisjscott"
@@ -13,12 +15,17 @@ END = "<!-- CURRENT-PROJECT:END -->"
 
 
 def api(path):
-    # Deliberately unauthenticated: only public activity can be published.
-    request = Request("https://api.github.com" + path, headers={
+    # Token (if present) only raises the rate limit; the script still
+    # publishes public repos only, checked explicitly below.
+    headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
         "User-Agent": "public-profile-updater",
-    })
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request("https://api.github.com" + path, headers=headers)
     with urlopen(request, timeout=20) as response:
         return json.load(response)
 
@@ -91,6 +98,10 @@ def update(path=Path("README.md")):
 if __name__ == "__main__":
     try:
         update()
+    except HTTPError as e:
+        print(f"GitHub API returned {e.code}; existing README preserved.",
+              file=sys.stderr)
+        sys.exit(0 if e.code in (403, 429) else 1)
     except Exception:
         print("Update failed; existing README preserved. Check API access and markers.",
               file=sys.stderr)
