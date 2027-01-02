@@ -5,11 +5,11 @@
 Final-year CSE (AI) student at MIT ADT University, Pune. Backend intern at **.tiesverse**. I debug from logs and source, and I build things beyond tutorials.
 
 <!-- CURRENT-PROJECT:START -->
-**Currently working on:** [fineract](https://github.com/krisjscott/fineract)
+**Currently working on:** [dsa&#45;platform](https://github.com/krisjscott/dsa-platform)
 
-Latest public push: 30 Dec 2026, 09:39 UTC | [254305d](https://github.com/krisjscott/fineract/commit/254305d63f38336f273bbc63c15c58b6bd6b51a6)
+Latest public push: 02 Jan 2027, 05:25 UTC | [20362e3](https://github.com/krisjscott/dsa-platform/commit/20362e3d9559825a608e2090b53cfae70159429f)
 
-Merge pull request &#35;7398 from Harshita&#45;008&#47;FINERACT&#45;3584&#45;save&#45;deposit&#45;transaction&#45;note
+Fix code visibility&#44; Next question button&#44; remove price text
 <!-- CURRENT-PROJECT:END -->
 
 ---
